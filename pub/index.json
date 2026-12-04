@@ -19,6 +19,14 @@
         "name": "Pusselspel"
       }
     },
+    "strategygame": {
+      "en_US": {
+        "name": "Strategy Games"
+      },
+      "sv_SE": {
+        "name": "Strategispel"
+      }
+    },
     "util": {
       "en_US": {
         "name": "Utilities"
@@ -38,10 +46,10 @@
     {
       "en_US": {
         "name": "Cave Story",
-        "description": "A fun Japanese action/platformer/RPG, ported to the PSP by ufo_z."
+        "description": "A much loved Japanese action platformer with RPG elements. Explore a cave world, find weapons and level them up, and uncover the story of the island and its inhabitants, the Mimigas. Ported to the PSP by ufo_z from Pixel's original code."
       },
       "sv_SE": {
-        "description": "Ett roligt japanskt action/platform/RPG-spel."
+        "description": "Ett omtyckt japanskt actionplattformsspel med RPG-inslag. Utforska en grottvärld, hitta vapen och uppgradera dem, och avslöja historien om ön och dess invånare, Mimigorna. Portat till PSP av ufo_z från Pixels originalkod."
       },
       "author": "Studio Pixel",
       "category": "actiongame",
@@ -55,20 +63,39 @@
     },
     {
       "en_US": {
-        "name": "Ozone",
-        "description": "Ozone is a mix of an action game and a puzzle game where you have to find all the blue gems in labyrinth-style levels without losing your air."
+        "name": "TrigWars PSP",
+        "description": "A fast paced multi-directional shooter inspired by Geometry Wars. Steer with the analog stick, thrust with L, fire with R, and save your smart bombs for when the screen fills up. Hiscore table with name entry. 3rd place in the NEO Summer Coding Compo 2006."
       },
-      "author": "Helius",
-      "category": "actiongame",
-      "website-url": "https://www.dcemu.co.uk/vbulletin/threads/68208-Release-Ozone-PSP",
+      "author": "7IM",
+      "website-url": "https://www.gamebrew.org/wiki/TrigWars_PSP",
       "license": "freeware",
-      "file": "Ozone",
-      "size": 37225619
+      "icon-url": "/icons/TrigWars_icon0.png",
+      "category": "actiongame",
+      "file": "TrigWars",
+      "content-rating": 100,
+      "size": 610881
+    },
+    {
+      "en_US": {
+        "name": "Webfest",
+        "description": "A Tempest-style tunnel shooter. Move your ship around the edge of the web and clear it of web pests across 20 levels of increasing difficulty. Accurate shooting charges up rapid fire and a smart bomb that clears the whole web. Made for GBAX 2007."
+      },
+      "author": "James Higgs",
+      "version": "1.2",
+      "last-updated": "2024-09-01",
+      "icon-url": "/icons/webfest_icon0.png",
+      "file": "webfest",
+      "website-url": "https://jum.pdroms.de/PSP/pspprog.html",
+      "license": "freeware",
+      "category": "actiongame",
+      "size": 420960,
+      "content-rating": 100,
+      "hidden": false
     },
     {
       "en_US": {
         "name": "Kosmodrones",
-        "description": "A Gravity Force-inspired space game."
+        "description": "A space game inspired by the Amiga classic Gravity Force. Steer your ship with thrust and rotation, fighting gravity and inertia as you fly through the levels."
       },
       "author": "Abhoth",
       "icon-url": "/icons/Kosmodrones_icon0.png",
@@ -76,87 +103,45 @@
       "file": "Kosmodrones",
       "website-url": "https://www.kosmodrones.com",
       "license": "freeware",
-      "category": "game",
+      "category": "actiongame",
       "size": 46533166,
       "hidden": false
     },
     {
       "en_US": {
-        "name": "Webfest",
-        "description": "A tempest clone."
+        "name": "Kurok",
+        "description": "A first-person shooter on a modified Quake engine. Fight soldiers and dinosaurs through canyons, lava caverns, bunkers and labs, with 10 weapons from a hunting knife and explosive arrows to a minigun and a laser-guided rocket launcher. One full single-player episode, plus multiplayer with bots."
       },
-      "author": "James Higgs",
-      "version": "1.2",
-      "last-updated": "2024-09-01",
-      "file": "webfest",
-      "website-url": "https://jum.pdroms.de/PSP/pspprog.html",
+      "author": "MDave",
+      "category": "actiongame",
+      "website-url": "http://www.bladebattles.com/kurok/",
       "license": "freeware",
-      "category": "game",
-      "size": 420960,
+      "version": "0.4",
+      "icon-url": "/icons/KurokPSP_icon0.png",
+      "pic1-url": "/icons/KurokPSP_pic1.png",
+      "file": "KurokPSP",
       "content-rating": 100,
-      "hidden": false
+      "size": 43749683
     },
     {
       "en_US": {
-        "name": "Mega Drops",
-        "description": "A game by daaa."
+        "name": "Silveredge",
+        "description": "An original bullet hell shooter. Fly your ship through waves of enemies attacking from every direction, and hold R to lock on to targets, then release it to fire homing missiles. Three difficulty levels and a high score table. Made for the PSP Genesis Competition 2011."
       },
-      "author": "Daaa",
-      "icon-url": "/icons/MegaDrops_icon0.png",
-      "file": "MegaDrops",
-      "category": "game",
-      "website-url": "https://www.gamebrew.org/wiki/Mega_Drops_PSP",
+      "author": "AndrewYY",
+      "category": "actiongame",
+      "website-url": "https://wololo.net/talk/viewtopic.php?t=6506",
       "license": "freeware",
-      "size": 16035486,
-      "content-rating": 100,
-      "hidden": false
-    },
-    {
-      "en_US": {
-        "name": "Mega Drops 2",
-        "description": "A game by daaa."
-      },
-      "author": "Daaa",
-      "icon-url": "/icons/MegaDrops2_icon0.png",
-      "file": "MegaDrops2",
-      "website-url": "https://www.gamebrew.org/wiki/Mega_Drops_2_PSP",
-      "license": "freeware",
-      "category": "game",
-      "size": 58819599,
-      "content-rating": 100,
-      "hidden": false
-    },
-    {
-      "en_US": {
-        "name": "Battlegrounds 3",
-        "description": "A tank battle sim."
-      },
-      "author": "wickles/xfacter",
-      "icon-url": "/icons/bg3_icon0.png",
-      "file": "bg3",
-      "website-url": "https://github.com/xfacter/battlegrounds3",
-      "license": "GPL",
-      "category": "game",
-      "size": 2789524,
-      "content-rating": 100,
-      "hidden": false
-    },
-    {
-      "en_US": {
-        "name": "PSP-Flower",
-        "description": "A nice audiovisual experience. Bonus: Press X."
-      },
-      "author": "Moppi Productions",
-      "file": "flower",
-      "category": "demoscene",
-      "license": "freeware",
-      "website-url": "https://www.pouet.net/prod.php?which=19256",
-      "size": 2057480
+      "version": "1.1",
+      "icon-url": "/icons/Silveredge_icon0.png",
+      "pic1-url": "/icons/Silveredge_pic1.png",
+      "file": "Silveredge",
+      "size": 6958590
     },
     {
       "en_US": {
         "name": "rROOTAGE",
-        "description": "A port of Kenta Cho's PC shooter rRootage."
+        "description": "A port of Kenta Cho's PC shooter rRootage. A boss rush: every stage is a single huge boss that fills the screen with intricate bullet patterns. Four game modes, each with its own way of dodging and fighting back."
       },
       "author": "mrbrown, Kenta Cho",
       "pic1-url": "/icons/rROOTAGE_pic1.png",
@@ -169,8 +154,179 @@
     },
     {
       "en_US": {
+        "name": "Kobo Deluxe",
+        "description": "A fast arcade space shooter. Destroy the labyrinth-shaped space bases in each level by shooting out their cores, while dodging rocks and the ships they launch at you. 50 levels of increasing difficulty. An enhanced version of Akira Higuchi's XKobo, ported for the PSP Genesis Competition 2011. Note: this port has no sound."
+      },
+      "author": "David Olofson, Akira Higuchi, PSP port by Riviera71",
+      "category": "actiongame",
+      "website-url": "http://olofson.net/kobodl/",
+      "license": "GPL",
+      "version": "0.5.1",
+      "icon-url": "/icons/KoboDeluxe_icon0.png",
+      "pic1-url": "/icons/KoboDeluxe_pic1.png",
+      "file": "KoboDeluxe",
+      "size": 2328766
+    },
+    {
+      "en_US": {
+        "name": "Defense Station Portable",
+        "description": "Tower defense. Place cannons, lasers and anti-air guns along the river, and upgrade them with the points you earn to stop 50 waves of boats, crocodiles, bears and choppers on each of the 4 maps. 15 achievements to unlock. 2nd place in the NEO Summer Coding Compo 2007."
+      },
+      "author": "danzel, surreal",
+      "category": "strategygame",
+      "website-url": "http://ironshod.co.nz",
+      "license": "freeware",
+      "icon-url": "/icons/dsp_icon0.png",
+      "pic1-url": "/icons/dsp_pic1.png",
+      "file": "dsp",
+      "size": 5497353
+    },
+    {
+      "en_US": {
+        "name": "Cube Runner Advanced",
+        "description": "Steer through a field of cubes at speed without hitting any. 20 hand-designed levels plus endless and arcade modes. An extended version of Stinkee2's Cube Runner, with new levels by Zix."
+      },
+      "author": "Zix, Stinkee2",
+      "category": "actiongame",
+      "license": "freeware",
+      "version": "1.3",
+      "icon-url": "/icons/CubeRunner_icon0.png",
+      "pic1-url": "/icons/CubeRunner_pic1.png",
+      "file": "CubeRunner",
+      "size": 6130183
+    },
+    {
+      "en_US": {
+        "name": "Mega Drops",
+        "description": "A musical puzzle game in the spirit of Puyo Puyo and Magical Drop, with Lumines-style visuals and electro music. Drop pairs of blocks and match 4 of the same shape to clear them, while new lines rise from the bottom. 3 levels with 3 difficulties each, plus a tutorial. 2nd place in the PDRoms Coding Competition 3.99."
+      },
+      "author": "Daaa",
+      "icon-url": "/icons/MegaDrops_icon0.png",
+      "file": "MegaDrops",
+      "category": "actiongame",
+      "website-url": "https://www.gamebrew.org/wiki/Mega_Drops_PSP",
+      "license": "freeware",
+      "size": 16035486,
+      "content-rating": 100,
+      "hidden": false
+    },
+    {
+      "en_US": {
+        "name": "Mega Drops 2",
+        "description": "The sequel to Mega Drops. Drop pairs of blocks so that 4 or more of the same shape collide and explode, and survive the rising lines until the music ends. Adds shielded and joker blocks, and gameplay twists specific to each level."
+      },
+      "author": "Daaa",
+      "icon-url": "/icons/MegaDrops2_icon0.png",
+      "file": "MegaDrops2",
+      "website-url": "https://www.gamebrew.org/wiki/Mega_Drops_2_PSP",
+      "license": "freeware",
+      "category": "actiongame",
+      "size": 58819599,
+      "content-rating": 100,
+      "hidden": false
+    },
+    {
+      "en_US": {
+        "name": "Breakout",
+        "description": "A remake of the Atari classic. Bounce the ball off your paddle to break all the bricks, across 10 levels with power-ups."
+      },
+      "author": "Jairo David",
+      "website-url": "",
+      "license": "freeware",
+      "icon-url": "/icons/Breakout_icon0.png",
+      "category": "actiongame",
+      "file": "Breakout",
+      "content-rating": 100,
+      "size": 1123024
+    },
+    {
+      "en_US": {
+        "name": "Battlegrounds 3",
+        "description": "A hovertank deathmatch. Wear down enemy tanks' shields, then their armor, switching between machine gun, laser, tank shells and missiles to suit the target. Supports custom maps. 3rd place in PSP-Hacks' Homebrew Idol 2."
+      },
+      "author": "wickles/xfacter",
+      "icon-url": "/icons/bg3_icon0.png",
+      "file": "bg3",
+      "website-url": "https://github.com/xfacter/battlegrounds3",
+      "license": "GPL",
+      "category": "actiongame",
+      "size": 2789524,
+      "content-rating": 100,
+      "hidden": false
+    },
+    {
+      "en_US": {
+        "name": "PSP Revolution",
+        "description": "A DDR clone for PSP. Hit the arrows to the beat on the d-pad or face buttons. Plays StepMania songs (.sm and .dwi), and has song modifiers like Dark, Blind and Dizzy."
+      },
+      "author": "?",
+      "website-url": "https://archive.org/details/pspr.-7z",
+      "license": "freeware",
+      "icon-url": "/icons/PSPRev_v03a_icon0.png",
+      "category": "actiongame",
+      "pic1-url": "/icons/PSPRev_v03a_pic1.png",
+      "file": "PSPRev_v03a",
+      "content-rating": 100,
+      "size": 21888247
+    },
+    {
+      "en_US": {
+        "name": "Globble",
+        "description": "You're a blob. Leap around the arena eating smaller blobs to score points and grow, while staying away from the ones bigger than you. Two three-minute game modes. Winner of the Reviving the PSP game jam in 2023."
+      },
+      "author": "CG8516",
+      "category": "actiongame",
+      "website-url": "https://cg8516.itch.io/globble",
+      "license": "freeware",
+      "icon-url": "/icons/Globble_icon0.png",
+      "file": "Globble",
+      "size": 11683825
+    },
+    {
+      "en_US": {
+        "name": "Ozone",
+        "description": "Part action game, part puzzle game. Bounce an air-filled ball through labyrinth-style levels full of enemies and traps, collecting all the blue gems before you run out of air. Refill at pumps, and pick up gems that let you shoot back. 1st place in the NEO Summer Coding Compo 2007."
+      },
+      "author": "Helius",
+      "category": "actiongame",
+      "website-url": "https://www.dcemu.co.uk/vbulletin/threads/68208-Release-Ozone-PSP",
+      "license": "freeware",
+      "icon-url": "/icons/Ozone_icon0.png",
+      "file": "Ozone",
+      "size": 37225619
+    },
+    {
+      "en_US": {
+        "name": "Chuckie Egg",
+        "description": "A classic BBC B Micro platform game, rewritten for the PSP. Run, jump and climb ladders to collect all the eggs in each level, while avoiding the hens."
+      },
+      "author": "Richard Rose",
+      "website-url": "https://www.gamebrew.org/wiki/Chuckie_Egg_PSP_by_Richard_Rose",
+      "license": "freeware",
+      "icon-url": "/icons/ChuckieEgg_icon0.png",
+      "category": "actiongame",
+      "pic1-url": "/icons/ChuckieEgg_pic1.png",
+      "file": "ChuckieEgg",
+      "content-rating": 100,
+      "size": 180238
+    },
+    {
+      "en_US": {
+        "name": "PSP-Flower",
+        "description": "A nice audiovisual experience: an endlessly growing flower, by the demogroup Moppi Productions. Play with it using the analog stick and buttons. Bonus: Press X."
+      },
+      "author": "Moppi Productions",
+      "icon-url": "/icons/flower_icon0.png",
+      "file": "flower",
+      "category": "demoscene",
+      "license": "freeware",
+      "website-url": "https://www.pouet.net/prod.php?which=19256",
+      "size": 2057480
+    },
+    {
+      "en_US": {
         "name": "Yellow Rose of Texas",
-        "description": "A ground-breaking 4KB demo for the PC, ported to the PSP."
+        "description": "A ground-breaking 4KB demo, by Fit and Bandwagon, that won 1st place at Assembly 2003. Music and visuals in just 4 kilobytes. This PSP port has a faster framerate and a shorter precalc than the original."
       },
       "author": "Fit && Bandwagon",
       "pic1-url": "/icons/Yellow_Rose_pic1.png",
@@ -183,7 +339,7 @@
     {
       "en_US": {
         "name": "Planet Hively",
-        "description": "A musicdisk - a collection of electronic music as a PSP app."
+        "description": "A musicdisk: a collection of electronic tracker music as a PSP app, by IRIS and Up Rough. Pick tracks by clicking the petals of the flowers in the menu. Built on the HivelyTracker replayer. There's a hidden bonus track."
       },
       "author": "IRIS && Uprough",
       "pic1-url": "/icons/Planet_Hively_pic1.png",
@@ -198,7 +354,7 @@
     {
       "en_US": {
         "name": "Suicide Barbie",
-        "description": "The #1 demo for PSP. Very impressive graphics. A little racy but not very."
+        "description": "The #1 demo for PSP. Very impressive graphics. A little racy but not very. By The Black Lotus, 1st place in the wild compo at Breakpoint 2007."
       },
       "author": "The Black Lotus",
       "pic1-url": "/icons/SuicideBarbie_pic1.png",
@@ -209,95 +365,6 @@
       "icon-url": "/icons/SuicideBarbie_icon0.png",
       "content-rating": 100,
       "size": 24335369
-    },
-    {
-      "en_US": {
-        "name": "TrigWars PSP",
-        "description": "A fast paced action game inspired by Geometry Wars."
-      },
-      "author": "7IM",
-      "website-url": "https://www.gamebrew.org/wiki/TrigWars_PSP",
-      "license": "freeware",
-      "icon-url": "",
-      "category": "actiongames",
-      "file": "TrigWars",
-      "content-rating": 100,
-      "size": 610881
-    },
-    {
-      "en_US": {
-        "name": "Chuckie Egg",
-        "description": "A classic BBC B Micro game, rewritten for the PSP."
-      },
-      "author": "Richard Rose",
-      "website-url": "https://www.gamebrew.org/wiki/Chuckie_Egg_PSP_by_Richard_Rose",
-      "license": "freeware",
-      "icon-url": "/icons/ChuckieEgg_icon0.png",
-      "category": "actiongames",
-      "pic1-url": "/icons/ChuckieEgg_pic1.png",
-      "file": "ChuckieEgg",
-      "content-rating": 100,
-      "size": 180238
-    },
-    {
-      "en_US": {
-        "name": "Breakout",
-        "description": "A breakout clone."
-      },
-      "author": "Jairo David",
-      "website-url": "",
-      "license": "freeware",
-      "icon-url": "/icons/Breakout_icon0.png",
-      "category": "actiongames",
-      "file": "Breakout",
-      "content-rating": 100,
-      "size": 1123024,
-      "hidden": true
-    },
-    {
-      "en_US": {
-        "name": "Attack of the Mutants",
-        "description": "Shoot-em up."
-      },
-      "author": "DeNitro",
-      "license": "freeware",
-      "website-url": "",
-      "icon-url": "",
-      "category": "actiongames",
-      "file": "AOTM",
-      "size": 5580927,
-      "hidden": true
-    },
-    {
-      "en_US": {
-        "name": "LamecraftMod",
-        "description": "A fairly simple Minecraft clone."
-      },
-      "author": "?",
-      "website-url": "",
-      "icon-url": "/icons/LamecraftMod_icon0.png",
-      "license": "freeware",
-      "category": "actiongames",
-      "pic1-url": "/icons/LamecraftMod_pic1.png",
-      "file": "LamecraftMod",
-      "content-rating": 100,
-      "size": 17887288,
-      "hidden": true
-    },
-    {
-      "en_US": {
-        "name": "PSP Revolution",
-        "description": "A DDR clone for PSP"
-      },
-      "author": "?",
-      "website-url": "https://archive.org/details/pspr.-7z",
-      "license": "freeware",
-      "icon-url": "/icons/PSPRev_v03a_icon0.png",
-      "category": "actiongames",
-      "pic1-url": "/icons/PSPRev_v03a_pic1.png",
-      "file": "PSPRev_v03a",
-      "content-rating": 100,
-      "size": 21888247
     }
   ]
 }
